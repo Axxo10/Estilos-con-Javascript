@@ -1,0 +1,35 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: black;
+}
+.contenedor {
+    background-color: rgb(39, 39, 39);
+    padding: 24px;
+    max-width: 400px;
+    border-radius: 12px;
+    margin: auto;
+}
+.subtitulo {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: aliceblue;
+}
+.peliculas{
+    padding: .8rem .5rem;
+    color: beige;
+    margin-bottom: .5rem;
+    border-radius: .5rem;
+    cursor: pointer;
+}
+.fondo-uno :hover{
+    background-color: rgba(73, 73, 73, 0.815);
+}
+.fondo-dos :hover{
+    background-color: rgba(201, 201, 201, 0.555);
+}
