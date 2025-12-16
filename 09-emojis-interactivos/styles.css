@@ -1,0 +1,52 @@
+* {
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    background-color: rgb(207, 2, 81);
+    font-family: 'Courier New', Courier, monospace;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 24px;
+    cursor: none;
+}
+
+ul {
+    list-style: none;
+}
+
+.instrucciones {
+    background-color: rgb(88, 86, 86);
+    color: aliceblue;
+    padding: 24px;
+    border-radius: 24px;
+    box-shadow: 0 24px 12px #0000003f;
+    align-content: center;
+    text-align: center;
+
+}
+.instrucciones p {
+    margin: 12px;
+}
+
+.instrucciones ul {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+div {
+    position: absolute;
+}
+.cursor {
+    position: absolute;
+    top:100px ;
+    left: 100px;
+    font-size: 32px;
+}
